@@ -63,7 +63,12 @@ Within `ray`. The bulk of the change lives in `ray.data` (a new lineage tracker 
 
 ### Required Reviewers
 
+@edoakes
+@goutamvenkat-anyscale
+
 ### Shepherd of the Proposal (should be a senior committer)
+
+@Kunchd
 
 ## Design and Architecture
 
